@@ -4,7 +4,7 @@
     "id": "pid-object-detection",
     "name": "PID",
     "short_name": "pid-od",
-    "description": "Object detection packaging of the PID pavement image dataset with VOC box-level distress annotations.",
+    "description": "PID (Pavement Image Dataset) is a pavement distress dataset of Google Street View images with VOC box-level annotations.",
     "year": 2020
   },
   "project_context": {
