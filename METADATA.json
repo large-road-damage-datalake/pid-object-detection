@@ -19,7 +19,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "Google Street View imagery obtained through the Google API",
@@ -52,7 +52,10 @@
           "description": "PID distress class: Reflective Crack",
           "color": "#254361",
           "canonical_name": "crack.reflective",
-          "instances": 12428
+          "instances": 12428,
+          "source_values": [
+            "Reflective Crack"
+          ]
         },
         {
           "id": 2,
@@ -60,7 +63,10 @@
           "description": "PID distress class: Transverse Crack",
           "color": "#4A86C2",
           "canonical_name": "crack.transverse",
-          "instances": 5343
+          "instances": 5343,
+          "source_values": [
+            "Transvers Crack"
+          ]
         },
         {
           "id": 3,
@@ -68,7 +74,10 @@
           "description": "PID distress class: Block Crack",
           "color": "#6FC924",
           "canonical_name": "crack.block",
-          "instances": 9709
+          "instances": 9709,
+          "source_values": [
+            "Block Crack"
+          ]
         },
         {
           "id": 4,
@@ -76,7 +85,10 @@
           "description": "PID distress class: Longitudinal Crack",
           "color": "#940D85",
           "canonical_name": "crack.longitudinal",
-          "instances": 2892
+          "instances": 2892,
+          "source_values": [
+            "Longitudinal Crack"
+          ]
         },
         {
           "id": 5,
@@ -84,7 +96,10 @@
           "description": "PID distress class: Alligator Crack",
           "color": "#B950E6",
           "canonical_name": "crack.alligator",
-          "instances": 4838
+          "instances": 4838,
+          "source_values": [
+            "Aligator Crack"
+          ]
         },
         {
           "id": 6,
@@ -92,7 +107,10 @@
           "description": "PID distress class: Sealed Reflective Crack",
           "color": "#DE9348",
           "canonical_name": "crack.sealed.reflective",
-          "instances": 5910
+          "instances": 5910,
+          "source_values": [
+            "Sealed Reflective Crack"
+          ]
         },
         {
           "id": 7,
@@ -100,7 +118,10 @@
           "description": "PID distress class: Sealed Block Crack",
           "color": "#04D6A9",
           "canonical_name": "crack.sealed.block",
-          "instances": 2
+          "instances": 2,
+          "source_values": [
+            "Sealed Block Crack"
+          ]
         },
         {
           "id": 8,
@@ -108,7 +129,10 @@
           "description": "PID distress class: Sealed Transverse Crack",
           "color": "#291A0B",
           "canonical_name": "crack.sealed.transverse",
-          "instances": 1
+          "instances": 1,
+          "source_values": [
+            "Sealed Transvers Cracks"
+          ]
         },
         {
           "id": 9,
@@ -116,7 +140,10 @@
           "description": "PID distress class: Lane Longitudinal Crack",
           "color": "#4E5D6C",
           "canonical_name": "crack.longitudinal",
-          "instances": 12102
+          "instances": 12102,
+          "source_values": [
+            "Lane Longitudinal Crack"
+          ]
         },
         {
           "id": 10,
@@ -124,7 +151,10 @@
           "description": "PID distress class: Sealed Longitudinal Crack",
           "color": "#73A0CD",
           "canonical_name": "crack.sealed.longitudinal",
-          "instances": 13610
+          "instances": 13610,
+          "source_values": [
+            "Sealed Longitudinal Crack"
+          ]
         },
         {
           "id": 11,
@@ -132,9 +162,16 @@
           "description": "PID distress class: pothole",
           "color": "#98E32F",
           "canonical_name": "pothole",
-          "instances": 637
+          "instances": 637,
+          "source_values": [
+            "pothole"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "label_name",
+        "note": "Each object is labelled by a class name in the source XML files; source_values lists the exact names used, including the source misspellings Transvers Crack, Aligator Crack and Sealed Transvers Cracks."
+      }
     }
   ],
   "statistics": {
@@ -238,7 +275,7 @@
     "year": 2020
   },
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack.alligator",
@@ -251,9 +288,6 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "alligator",
-          "Alligator crack",
-          "Aligator Crack",
           "Alligator Crack"
         ],
         "source_labels": [
@@ -261,7 +295,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
@@ -276,7 +310,6 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "Block crack",
           "Block Crack"
         ],
         "source_labels": [
@@ -284,7 +317,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic."
       },
@@ -299,10 +332,8 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "longitudinal",
-          "Longitudinal crack",
-          "Lane Longitudinal Crack",
-          "Longitudinal Crack"
+          "Longitudinal Crack",
+          "Lane Longitudinal Crack"
         ],
         "source_labels": [
           "Longitudinal Crack",
@@ -310,9 +341,10 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "lossy",
         "mapping_confidence": "high",
-        "description": "Crack running roughly parallel to the road centreline."
+        "description": "Crack running roughly parallel to the road centreline.",
+        "mapping_note": "Merges distinct source labels into one class: Longitudinal Crack, Lane Longitudinal Crack."
       },
       {
         "canonical_name": "crack.reflective",
@@ -332,106 +364,109 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack in an overlay that mirrors a joint or crack in the pavement layer beneath."
       },
       {
         "canonical_name": "crack.sealed.longitudinal",
         "display_name": "Sealed Longitudinal Crack",
-        "damage_family": "crack",
+        "damage_family": "crack_sealing",
         "damage_subtype": "sealed_longitudinal",
-        "role": "damage_target",
-        "semantic_role": "damage",
-        "training_role": "target",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
         "status": "provisional",
-        "is_damage_target": true,
+        "is_damage_target": false,
         "aliases": [
-          "Sealed Longitudinal Crack",
-          "sealed longitudinal crack",
-          "sealed_longitudinal_crack"
+          "Sealed Longitudinal Crack"
         ],
         "source_labels": [
           "Sealed Longitudinal Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Sealed crack running roughly parallel to the road centreline."
+        "description": "Sealed crack running roughly parallel to the road centreline.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "crack.sealed.transverse",
         "display_name": "Sealed Transverse Crack",
-        "damage_family": "crack",
+        "damage_family": "crack_sealing",
         "damage_subtype": "sealed_transverse",
-        "role": "damage_target",
-        "semantic_role": "damage",
-        "training_role": "target",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
         "status": "provisional",
-        "is_damage_target": true,
+        "is_damage_target": false,
         "aliases": [
-          "Sealed Transverse Crack",
-          "sealed transverse crack",
-          "sealed_transverse_crack",
-          "Sealed Transvers Cracks"
+          "Sealed Transverse Crack"
         ],
         "source_labels": [
           "Sealed Transverse Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Sealed crack running roughly perpendicular to the road centreline."
+        "description": "Sealed crack running roughly perpendicular to the road centreline.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "crack.sealed.block",
         "display_name": "Sealed Block Crack",
-        "damage_family": "crack",
+        "damage_family": "crack_sealing",
         "damage_subtype": "sealed_block",
-        "role": "damage_target",
-        "semantic_role": "damage",
-        "training_role": "target",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
         "status": "provisional",
-        "is_damage_target": true,
+        "is_damage_target": false,
         "aliases": [
-          "Sealed Block Crack",
-          "sealed block crack",
-          "sealed_block_crack"
+          "Sealed Block Crack"
         ],
         "source_labels": [
           "Sealed Block Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Sealed cracks dividing the pavement into roughly rectangular blocks."
+        "description": "Sealed cracks dividing the pavement into roughly rectangular blocks.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "crack.sealed.reflective",
         "display_name": "Sealed Reflective Crack",
-        "damage_family": "crack",
+        "damage_family": "crack_sealing",
         "damage_subtype": "sealed_reflective",
-        "role": "damage_target",
-        "semantic_role": "damage",
-        "training_role": "target",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
         "status": "provisional",
-        "is_damage_target": true,
+        "is_damage_target": false,
         "aliases": [
-          "Sealed Reflective Crack",
-          "sealed reflective crack",
-          "sealed_reflective_crack"
+          "Sealed Reflective Crack"
         ],
         "source_labels": [
           "Sealed Reflective Crack"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
-        "description": "Sealed crack in an overlay that mirrors a joint or crack beneath."
+        "description": "Sealed crack in an overlay that mirrors a joint or crack beneath.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "crack.transverse",
@@ -444,9 +479,6 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "transverse",
-          "Transverse crack",
-          "Transvers Crack",
           "Transverse Crack"
         ],
         "source_labels": [
@@ -454,7 +486,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Crack running roughly perpendicular to the road centreline."
       },
@@ -469,14 +501,14 @@
         "status": "stable",
         "is_damage_target": true,
         "aliases": [
-          "pothole"
+          "Pothole"
         ],
         "source_labels": [
           "pothole"
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
+        "mapping_type": "exact",
         "mapping_confidence": "high",
         "description": "Bowl-shaped hole where pavement material has broken away."
       }
