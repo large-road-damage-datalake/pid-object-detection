@@ -262,7 +262,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
         "canonical_name": "crack.block",
@@ -284,7 +285,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks dividing the pavement into roughly rectangular blocks, typically from shrinkage rather than traffic."
       },
       {
         "canonical_name": "crack.longitudinal",
@@ -309,7 +311,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.reflective",
@@ -330,7 +333,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack in an overlay that mirrors a joint or crack in the pavement layer beneath."
       },
       {
         "canonical_name": "crack.sealed.longitudinal",
@@ -353,7 +357,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Sealed crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.sealed.transverse",
@@ -377,7 +382,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Sealed crack running roughly perpendicular to the road centreline."
       },
       {
         "canonical_name": "crack.sealed.block",
@@ -400,7 +406,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Sealed cracks dividing the pavement into roughly rectangular blocks."
       },
       {
         "canonical_name": "crack.sealed.reflective",
@@ -423,7 +430,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Sealed crack in an overlay that mirrors a joint or crack beneath."
       },
       {
         "canonical_name": "crack.transverse",
@@ -447,7 +455,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly perpendicular to the road centreline."
       },
       {
         "canonical_name": "pothole",
@@ -468,7 +477,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       }
     ],
     "damage_types": [
