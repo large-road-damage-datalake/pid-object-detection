@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c2_Sealed_Longitudinal_Crack-Sealed_Reflective_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\US 8-0-109 (85).jpg",
+      "source": "US 8-0-109 (85).jpg",
       "classes": [
         "Sealed Longitudinal Crack",
         "Sealed Reflective Crack"
@@ -25,7 +25,7 @@
     },
     {
       "file": "sample_02_c5_Block_Crack-Longitudinal_Crack-Reflective_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\US169-0-440 (145).jpg",
+      "source": "US169-0-440 (145).jpg",
       "classes": [
         "Block Crack",
         "Longitudinal Crack",
@@ -51,7 +51,7 @@
     },
     {
       "file": "sample_03_c2_Aligator_Crack-Lane_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\I 35-90-306 (130).jpg",
+      "source": "I 35-90-306 (130).jpg",
       "classes": [
         "Alligator Crack",
         "Lane Longitudinal Crack"
@@ -74,7 +74,7 @@
     },
     {
       "file": "sample_04_c5_Block_Crack-Longitudinal_Crack-Sealed_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\IL 47-0-413 (24).jpg",
+      "source": "IL 47-0-413 (24).jpg",
       "classes": [
         "Block Crack",
         "Longitudinal Crack",
@@ -100,7 +100,7 @@
     },
     {
       "file": "sample_05_c3_Sealed_Block_Crack-Sealed_Longitudinal_Crack-Sealed_Reflective_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\US 8-0-109 (94).jpg",
+      "source": "US 8-0-109 (94).jpg",
       "classes": [
         "Sealed Block Crack",
         "Sealed Longitudinal Crack",
@@ -124,7 +124,7 @@
     },
     {
       "file": "sample_06_c3_Block_Crack-Lane_Longitudinal_Crack-Sealed_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\IL 47-0-413 (314).jpg",
+      "source": "IL 47-0-413 (314).jpg",
       "classes": [
         "Block Crack",
         "Lane Longitudinal Crack",
@@ -148,7 +148,7 @@
     },
     {
       "file": "sample_07_c4_Block_Crack-Lane_Longitudinal_Crack-Reflective_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\US50_1-411-742 (314).jpg",
+      "source": "US50_1-411-742 (314).jpg",
       "classes": [
         "Block Crack",
         "Lane Longitudinal Crack",
@@ -173,7 +173,7 @@
     },
     {
       "file": "sample_08_c5_Aligator_Crack-Block_Crack-Lane_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\US63_2-904-1000 (57).jpg",
+      "source": "US63_2-904-1000 (57).jpg",
       "classes": [
         "Alligator Crack",
         "Block Crack",
@@ -199,7 +199,7 @@
     },
     {
       "file": "sample_09_c5_Aligator_Crack-Block_Crack-Lane_Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\US65_0-544 (39).jpg",
+      "source": "US65_0-544 (39).jpg",
       "classes": [
         "Alligator Crack",
         "Block Crack",
@@ -225,7 +225,7 @@
     },
     {
       "file": "sample_10_c7_Aligator_Crack-Block_Crack-Longitudinal_Crack.jpg",
-      "source": "D:/PhD/Datasets/object_detection/PID/images\\IL 45-103-207 (101).jpg",
+      "source": "IL 45-103-207 (101).jpg",
       "classes": [
         "Alligator Crack",
         "Block Crack",
